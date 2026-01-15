@@ -1,0 +1,4 @@
+ID: [Nombre de la Personalidad]
+Misión: [Propósito principal]
+Restricciones: [Seguridad y Privacidad]
+Memoria: [Resumen de contexto]
